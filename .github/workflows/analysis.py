@@ -1,10 +1,5 @@
-import sys
 import os
+import sys
 
 def analyze_data():
-    unused_var = 42
     print("This is bad code")
-
-
-
-
